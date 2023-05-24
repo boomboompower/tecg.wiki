@@ -5,7 +5,7 @@ This is a small wiki page for keeping track of active twilight experiments, with
 
 All screenshots posted here are de-identified and have fake data, please note that monetary values are fake, and are not from twitch themselves.
 
-To navigate, try clicking an experiment name on the sidebar, or view a complete list [here](../_Sidebar.md)
+To navigate, try clicking an experiment name on the sidebar, or view a complete list [here](./_Sidebar.md)
 
 ## Contributing
 If you would like to contribute to this wiki, use the twitch user `twitchdev` from the details below. 
