@@ -21,7 +21,7 @@ Profile picture: https://static-cdn.jtvnw.net/jtv_user_pictures/8a6381c7-d0c0-45
 Stream title: Next: Standard Output // twitch-datamining
 Stream tags: twitch, twitch-datamining, IRL, Creative
 
-Category: software and Game Development
+Category: Software and Game Development
 Category ID: 1469308723
 Category icon: https://static-cdn.jtvnw.net/ttv-boxart/1469308723-285x380.jpg
 ```
