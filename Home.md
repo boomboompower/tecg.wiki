@@ -16,7 +16,7 @@ Please also ensure that all screenshots do not contain your own username!!!, and
 ```
 Username: TwitchDev
 User ID: 141981764
-Profile picture: `https://static-cdn.jtvnw.net/jtv_user_pictures/8a6381c7-d0c0-4576-b179-38bd5ce1d6af-profile_image-70x70.png`
+Profile picture: https://static-cdn.jtvnw.net/jtv_user_pictures/8a6381c7-d0c0-4576-b179-38bd5ce1d6af-profile_image-70x70.png
 
 Stream title: Next: Standard Output // twitch-datamining
 Stream tags: twitch, twitch-datamining, IRL, Creative
