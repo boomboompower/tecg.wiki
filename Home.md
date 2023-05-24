@@ -1,11 +1,27 @@
 Welcome to the twitch-experiments wiki!
 
-<details>
-  <summary><code>skins_enabled</code> on a valid channel</summary>
+## Forword
+This is a small wiki page for keeping track of active twilight experiments, without relying on using git commit history + comments. 
 
-![image](https://user-images.githubusercontent.com/12974350/229007234-ceedf551-3cac-4be9-9314-740a11f54b8b.png)
-![image](https://user-images.githubusercontent.com/12974350/229007279-4d13926a-47b2-453e-ba7f-6ed0167423e8.png)
-![image](https://user-images.githubusercontent.com/12974350/229008421-7920de4f-60ca-4c8c-a81f-3b4ae07a48e3.png)
+All screenshots posted here are de-identified and have fake data, please note that monetary values are fake, and are not from twitch themselves.
 
+To navigate, try clicking an experiment name on the sidebar, or view a complete list [here](../_Sidebar.md)
 
-</details>
+## Contributing
+If you would like to contribute to this wiki, use the twitch user `twitchdev` from the details below. 
+
+Please also ensure that all screenshots do not contain your own username!!!, and if possible leave a reference to this repository!
+
+### TwitchDev user information
+```
+Username: TwitchDev
+User ID: 141981764
+Profile picture: `https://static-cdn.jtvnw.net/jtv_user_pictures/8a6381c7-d0c0-4576-b179-38bd5ce1d6af-profile_image-70x70.png`
+
+Stream title: Next: Standard Output // twitch-datamining
+Stream tags: twitch, twitch-datamining, IRL, Creative
+
+Category: software and Game Development
+Category ID: 1469308723
+Category icon: https://static-cdn.jtvnw.net/ttv-boxart/1469308723-285x380.jpg
+```
