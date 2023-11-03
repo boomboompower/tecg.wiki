@@ -12,6 +12,8 @@ If you would like to contribute to this wiki, use the twitch user `twitchdev` fr
 
 Please also ensure that all screenshots do not contain your own username!!!, and if possible leave a reference to this repository!
 
+<details>
+<summary>User Information</summary>
 ### TwitchDev user information
 ```
 Username: TwitchDev
@@ -25,3 +27,4 @@ Category: Software and Game Development
 Category ID: 1469308723
 Category icon: https://static-cdn.jtvnw.net/ttv-boxart/1469308723-285x380.jpg
 ```
+</details>
