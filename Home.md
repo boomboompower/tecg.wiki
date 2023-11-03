@@ -13,9 +13,8 @@ If you would like to contribute to this wiki, use the twitch user `twitchdev` fr
 Please also ensure that all screenshots do not contain your own username!!!, and if possible leave a reference to this repository!
 
 <details>
-<summary>User Information</summary>
-### TwitchDev user information
-```
+<summary>TwitchDev user information</summary>
+<code>
 Username: TwitchDev
 User ID: 141981764
 Profile picture: https://static-cdn.jtvnw.net/jtv_user_pictures/8a6381c7-d0c0-4576-b179-38bd5ce1d6af-profile_image-70x70.png
@@ -26,5 +25,5 @@ Stream tags: twitch, twitch-datamining, IRL, Creative
 Category: Software and Game Development
 Category ID: 1469308723
 Category icon: https://static-cdn.jtvnw.net/ttv-boxart/1469308723-285x380.jpg
-```
+</code>
 </details>
